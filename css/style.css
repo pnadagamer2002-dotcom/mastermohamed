@@ -1,0 +1,1122 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --bg: #090909;
+    --panel: #121010;
+    --panel2: #191415;
+    --red: #8e1728;
+    --red2: #bd3048;
+    --text: #f4f0ed;
+    --muted: #a69d9a;
+    --line: rgba(255,255,255,.12);
+    --serif: "Cormorant Garamond", Georgia, serif;
+    --sans: "Manrope", Arial, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 14px/1.7 var(--sans);
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+.container {
+    width: min(1160px, calc(100% - 48px));
+    margin: auto;
+}
+
+.muted {
+    color: var(--muted);
+}
+
+.eyebrow,
+.kicker {
+    font-size: 10px;
+    letter-spacing: 2.5px;
+    font-weight: 800;
+    color: #c5aaa8;
+    text-transform: uppercase;
+}
+
+/* HEADER */
+
+.site-header {
+    height: 82px;
+    padding: 0 max(24px, calc((100vw - 1160px)/2));
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(9,9,9,.96);
+    border-bottom: 1px solid var(--line);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    backdrop-filter: blur(12px);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-mark {
+    width: 42px;
+    height: 42px;
+    border: 1px solid var(--red);
+    display: grid;
+    place-items: center;
+    font: 600 27px var(--serif);
+}
+
+.brand-mark span {
+    color: var(--red2);
+}
+
+.brand-name {
+    font-size: 11px;
+    letter-spacing: 2px;
+    line-height: 1.3;
+}
+
+.brand-name b {
+    font-weight: 800;
+}
+
+.brand-name small {
+    display: block;
+    color: #8f8582;
+    font-size: 8px;
+    letter-spacing: 3px;
+    margin-top: 4px;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+}
+
+.main-nav a {
+    font-size: 10px;
+    letter-spacing: 1.1px;
+    text-transform: uppercase;
+    color: #c2b9b5;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: #fff;
+}
+
+.main-nav .nav-cta {
+    border: 1px solid var(--red);
+    padding: 10px 15px;
+    color: #fff;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: 0;
+    color: white;
+    font-size: 24px;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 590px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(4,4,4,.96),
+            rgba(7,5,6,.68) 57%,
+            rgba(0,0,0,.25)
+        ),
+        url("https://blog.kinkly.com/wp-content/uploads/2024/07/Slut-Training.png")
+        center/cover;
+}
+
+.hero.small {
+    min-height: 360px;
+}
+
+.hero-content {
+    position: relative;
+    padding: 90px 0;
+}
+
+.hero h1 {
+    font: 500 clamp(58px, 9vw, 116px)/.82 var(--serif);
+    margin: 28px 0;
+}
+
+.hero h1 em,
+h1 em,
+h2 em {
+    font-style: normal;
+    color: var(--red2);
+}
+
+.hero-lead {
+    max-width: 550px;
+    color: #c9c0bc;
+    font-size: 15px;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+/* BUTTONS */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    min-height: 46px;
+    padding: 0 20px;
+    border: 1px solid transparent;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.btn-primary {
+    background: var(--red);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #aa2035;
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    border-color: #786c69;
+    color: white;
+}
+
+.btn-outline:hover {
+    border-color: white;
+}
+
+.btn-light {
+    background: #eee8e4;
+    color: #151111;
+}
+
+.btn-small {
+    min-height: 38px;
+    padding: 0 14px;
+}
+
+/* SECTIONS */
+
+.section {
+    padding: 85px 0;
+}
+
+.section-title {
+    font: 500 clamp(38px, 5vw, 60px)/1 var(--serif);
+    margin: 12px 0 20px;
+}
+
+.two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.panel {
+    background: linear-gradient(145deg, #171314, #0f0d0d);
+    border: 1px solid var(--line);
+    padding: 28px;
+    min-width: 0;
+}
+
+/* IMAGE CARD - CORRECTION */
+
+.card-image {
+    width: 100%;
+    height: 190px;
+    background: linear-gradient(140deg, #38151c, #111);
+    display: grid;
+    place-items: center;
+    color: #b9a7a4;
+    font: italic 25px var(--serif);
+    overflow: hidden;
+    position: relative;
+    border-radius: 3px;
+}
+
+/* Image inside the card */
+
+.card-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Large portrait image inside panel */
+
+.panel .card-image {
+    width: 100%;
+    height: 390px;
+    overflow: hidden;
+    border-radius: 3px;
+    background: #100d0e;
+}
+
+.panel .card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+/* CARDS */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    overflow: hidden;
+}
+
+.card-body {
+    padding: 22px;
+}
+
+.card h3 {
+    font: 600 27px var(--serif);
+    margin: 4px 0 8px;
+}
+
+.card p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.card .text-link {
+    margin-top: 10px;
+}
+
+.text-link {
+    display: inline-block;
+    color: white;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    border-bottom: 1px solid var(--red);
+    padding-bottom: 7px;
+}
+
+/* FEATURES */
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.feature {
+    min-height: 390px;
+    padding: 26px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background:
+        linear-gradient(0deg, rgba(0,0,0,.95), rgba(0,0,0,.2)),
+        url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfIsYndadlQGtHKSX2DfMjeTXmMlehD-DjYH4QUCEkUkj4LRAZ6AI-wEw&s=10")
+        center/cover;
+}
+
+.feature:nth-child(2) {
+    background-image:
+        linear-gradient(0deg, rgba(0,0,0,.95), rgba(0,0,0,.2)),
+        url("https://cdn.create.vista.com/api/media/medium/464567934/stock-photo-successful-businessman-passionate-women-seducing-him-leather-couch-black?token=");
+}
+
+.feature h2 {
+    font: 500 52px/.95 var(--serif);
+    margin: 10px 0;
+}
+
+.feature p {
+    max-width: 330px;
+    color: #d0c6c2;
+}
+
+.section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 30px;
+    margin-bottom: 35px;
+}
+
+.section-head > p {
+    max-width: 300px;
+}
+
+/* FORMS */
+
+.form-wrap {
+    max-width: 760px;
+    background: #121010;
+    border: 1px solid var(--line);
+    padding: 30px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.field.full {
+    grid-column: 1/-1;
+}
+
+.field label {
+    font-size: 10px;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    color: #c7b9b5;
+}
+
+.field input,
+.field select,
+.field textarea {
+    width: 100%;
+    background: #090909;
+    border: 1px solid #393031;
+    color: #fff;
+    padding: 13px 14px;
+    outline: none;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+    border-color: var(--red2);
+}
+
+.field textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.checkline {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    color: #bdb3af;
+    font-size: 11px;
+}
+
+.notice {
+    padding: 14px 16px;
+    border-left: 3px solid var(--red2);
+    background: #1b1214;
+    color: #d6c9c6;
+    font-size: 12px;
+    margin: 20px 0;
+}
+
+.status {
+    display: inline-block;
+    padding: 5px 9px;
+    border: 1px solid #75404a;
+    color: #e7b8bf;
+    font-size: 9px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* VIDEO */
+
+.video-box {
+    aspect-ratio: 16/9;
+    background: radial-gradient(ellipse at center, #38151c, #080808 70%);
+    border: 1px solid #43222a;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.video-box .play {
+    width: 68px;
+    height: 68px;
+    border: 1px solid #d6aab1;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 23px;
+    margin: 0 auto 15px;
+}
+
+.video-box h3 {
+    font: 500 32px var(--serif);
+    margin: 5px;
+}
+
+.video-box p {
+    font-size: 11px;
+    color: #c1b5b1;
+}
+
+.video-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 25px;
+}
+
+.video-item {
+    border: 1px solid var(--line);
+    padding: 18px;
+    background: var(--panel);
+}
+
+.video-item h3 {
+    font: 600 22px var(--serif);
+    margin: 6px 0;
+}
+
+.video-item p {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+.locked {
+    filter: grayscale(.4);
+}
+
+/* FOOTER */
+
+.site-footer {
+    background: #050505;
+    border-top: 1px solid var(--line);
+    padding: 48px 0 18px;
+    margin-top: 50px;
+}
+
+.footer-main {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr;
+    gap: 35px;
+    padding-bottom: 35px;
+}
+
+.footer-main p {
+    color: var(--muted);
+    font-size: 12px;
+    margin: 0;
+}
+
+.footer-links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.footer-links a {
+    font-size: 10px;
+    color: #b8aeaa;
+}
+
+.footer-bottom {
+    border-top: 1px solid var(--line);
+    padding-top: 16px;
+    display: flex;
+    justify-content: space-between;
+    color: #817875;
+    font-size: 9px;
+}
+
+/* AGE GATE */
+
+.age-gate {
+    position: fixed;
+    inset: 0;
+    z-index: 30;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+    background: rgba(0,0,0,.96);
+    backdrop-filter: blur(12px);
+}
+
+.age-gate.hidden {
+    display: none;
+}
+
+.age-card {
+    width: min(470px, 100%);
+    padding: 38px 30px;
+    text-align: center;
+    background: #121010;
+    border: 1px solid #74303c;
+}
+
+.age-card h2 {
+    font: 500 40px var(--serif);
+    margin: 8px 0;
+}
+
+.age-card p {
+    color: #bdb3af;
+    font-size: 12px;
+}
+
+.age-actions {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 22px 0;
+}
+
+/* ADMIN */
+
+.admin-shell {
+    display: grid;
+    grid-template-columns: 230px 1fr;
+    min-height: 65vh;
+}
+
+.admin-side {
+    background: #100d0e;
+    border-right: 1px solid var(--line);
+    padding: 25px;
+}
+
+.admin-side a {
+    display: block;
+    padding: 11px;
+    color: #c6b9b5;
+    font-size: 11px;
+    border-bottom: 1px solid var(--line);
+}
+
+.admin-main {
+    padding: 35px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.stat {
+    background: #171213;
+    border: 1px solid var(--line);
+    padding: 20px;
+}
+
+.stat strong {
+    display: block;
+    font: 500 35px var(--serif);
+    color: #d34a5f;
+}
+
+.table-wrap {
+    overflow: auto;
+    margin-top: 22px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 580px;
+}
+
+th,
+td {
+    text-align: left;
+    padding: 12px;
+    border-bottom: 1px solid var(--line);
+    font-size: 11px;
+}
+
+th {
+    color: #d8b5b8;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.empty {
+    padding: 30px;
+    text-align: center;
+    color: var(--muted);
+    border: 1px dashed #514044;
+}
+
+/* RESPONSIVE TABLET */
+
+@media(max-width:850px) {
+    .site-header {
+        height: 72px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .main-nav {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        right: 0;
+        padding: 20px 24px;
+        background: #0b0a0a;
+        border-bottom: 1px solid var(--line);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 17px;
+    }
+
+    .main-nav.open {
+        display: flex;
+    }
+
+    .main-nav .nav-cta {
+        text-align: center;
+    }
+
+    .two-col {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-shell {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-side {
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+    }
+
+    .admin-side nav {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 3px;
+    }
+
+    .admin-main {
+        padding: 25px;
+    }
+}
+
+/* RESPONSIVE MOBILE */
+
+@media(max-width:580px) {
+    .container {
+        width: calc(100% - 36px);
+    }
+
+    .section {
+        padding: 65px 0;
+    }
+
+    .hero {
+        min-height: 530px;
+    }
+
+    .hero-content {
+        padding: 70px 0;
+    }
+
+    .hero h1 {
+        font-size: clamp(58px, 17vw, 88px);
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+        max-width: 310px;
+    }
+
+    .cards,
+    .video-list,
+    .form-grid,
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .field.full {
+        grid-column: auto;
+    }
+
+    .section-head {
+        display: block;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .form-wrap {
+        padding: 20px;
+    }
+
+    .feature {
+        min-height: 350px;
+    }
+
+    .admin-main {
+        padding: 20px;
+    }
+
+    /* Image on mobile */
+
+    .panel {
+        padding: 15px;
+    }
+
+    .panel .card-image {
+        height: 350px;
+    }
+}
+
+/* VIDEO PLAYER */
+
+.video-item video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16/9;
+    background: #050505;
+    object-fit: cover;
+    margin-bottom: 12px;
+}
+
+.google-auth-panel .btn {
+    width: 100%;
+}
+
+/* PRACTICE GRID */
+
+.practice-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    padding: 14px;
+    background: #090909;
+    border: 1px solid #393031;
+}
+
+.practice-grid .checkline {
+    align-items: center;
+}
+
+.practice-grid input {
+    accent-color: #bd3048;
+    width: auto;
+    min-height: auto;
+    padding: 0;
+}
+
+.practice-grid input:disabled {
+    opacity: 1;
+}
+
+/* Masquage fiable des sections conditionnelles du formulaire */
+
+[hidden] {
+    display: none !important;
+}
+
+/* =========================================
+   MASTER TV — ACCÈS PRIVÉ
+========================================= */
+
+.tv-access {
+    min-height: 470px;
+    display: grid;
+    place-items: center;
+    padding: 35px 20px;
+    background:
+        radial-gradient(ellipse at center, #291016, #080808 75%);
+    border: 1px solid #43222a;
+}
+
+.tv-access-card {
+    width: min(470px, 100%);
+    padding: 40px 30px;
+    text-align: center;
+    background: #121010;
+    border: 1px solid #75404a;
+}
+
+.tv-lock {
+    width: 70px;
+    height: 70px;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 20px;
+    border: 1px solid #75404a;
+    border-radius: 50%;
+    font-size: 27px;
+}
+
+.tv-access-card h2 {
+    font: 500 38px/1.1 var(--serif);
+    margin: 12px 0;
+}
+
+.tv-access-card h2 em {
+    color: var(--red2);
+    font-style: normal;
+}
+
+.tv-access-card > p {
+    color: var(--muted);
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.tv-access-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.tv-access-card input {
+    width: 100%;
+    padding: 15px;
+    color: white;
+    background: #090909;
+    border: 1px solid #49343a;
+    outline: none;
+    text-align: center;
+    letter-spacing: 2px;
+}
+
+.tv-access-card input:focus {
+    border-color: var(--red2);
+}
+
+.tv-access-card button {
+    width: 100%;
+}
+
+.tv-error {
+    min-height: 20px;
+    margin: 0;
+    color: #ff647b;
+    font-size: 11px;
+}
+
+.tv-access-note {
+    display: block;
+    margin-top: 25px;
+    color: #796d6a;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+/* =========================================
+   MASTER TV — GRAND ÉCRAN
+========================================= */
+
+.tv-screen {
+    width: 100%;
+    padding: 18px;
+    background: #100d0e;
+    border: 1px solid #75404a;
+    box-shadow: 0 20px 70px rgba(0, 0, 0, .4);
+}
+
+.tv-screen.hidden {
+    display: none;
+}
+
+.tv-screen-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.tv-screen-header > div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.tv-live-dot {
+    width: 9px;
+    height: 9px;
+    background: #bd3048;
+    border-radius: 50%;
+    box-shadow: 0 0 12px #bd3048;
+}
+
+.tv-player {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #000;
+    overflow: hidden;
+    border: 1px solid #43222a;
+}
+
+.tv-player video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: #000;
+}
+
+.tv-video-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 22px 5px 5px;
+}
+
+.tv-video-info h3 {
+    font: 500 29px var(--serif);
+    margin: 5px 0;
+}
+
+.tv-video-info p:not(.eyebrow) {
+    color: var(--muted);
+    font-size: 11px;
+    margin: 0;
+}
+
+.tv-video-info .eyebrow {
+    margin: 0;
+}
+
+/* Classe pour masquer les éléments */
+
+.hidden {
+    display: none !important;
+}
+
+/* =========================================
+   RESPONSIVE MASTER TV
+========================================= */
+
+@media(max-width:580px) {
+
+    .tv-access {
+        min-height: 420px;
+        padding: 20px 12px;
+    }
+
+    .tv-access-card {
+        padding: 30px 20px;
+    }
+
+    .tv-access-card h2 {
+        font-size: 32px;
+    }
+
+    .tv-screen {
+        padding: 10px;
+    }
+
+    .tv-screen-header {
+        align-items: flex-start;
+    }
+
+    .tv-video-info {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .tv-video-info h3 {
+        font-size: 25px;
+    }
+
+    .tv-video-info button {
+        width: 100%;
+    }
+}

@@ -1,0 +1,5 @@
+EMAILJS-LOCAL-ONLY.txt
+.env
+.env.*
+!.env.example
+.vercel

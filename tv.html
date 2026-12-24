@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#090909">
+    <meta name="description" content="MASTER TV — MASTER MOHAMED">
+    <title>MASTER TV — MASTER MOHAMED</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <span class="brand-mark">M<span>.</span></span>
+            <span class="brand-name">
+                MASTER <b>MOHAMED</b>
+                <small>PRIVATE EXPERIENCE</small>
+            </span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+
+        <nav class="main-nav" id="mainNav">
+            <a href="index.html">Accueil</a>
+            <a href="profile.html">Le Master</a>
+            <a class="active" href="tv.html">MASTER TV</a>
+            <a href="vip.html">Club VIP</a>
+            <a href="gallery.html">Galerie</a>
+            <a class="nav-cta" href="booking.html">Réserver</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero small">
+            <div class="container hero-content">
+                <p class="eyebrow">TV · MASTER MOHAMED</p>
+                <h1>MASTER<br>TV</h1>
+                <p class="hero-lead">
+                    Les programmes, les annonces et les vidéos de l’univers.
+                </p>
+            </div>
+        </section>
+
+        <!-- SECTION MASTER TV -->
+        <section class="section container">
+
+            <div class="section-head">
+                <div>
+                    <p class="eyebrow">BROADCAST CHANNEL</p>
+                    <h2 class="section-title">MASTER <em>TV</em></h2>
+                </div>
+                <span class="status">Accès privé</span>
+            </div>
+
+            <!-- ÉCRAN DE DEMANDE DU CODE -->
+            <div class="tv-access" id="tvAccess">
+
+                <div class="tv-access-card">
+                    <div class="tv-lock">🔒</div>
+
+                    <p class="eyebrow">MASTER TV — PRIVATE ACCESS</p>
+
+                    <h2>Accès à la <em>télévision</em></h2>
+
+                    <p>
+                        Cette chaîne est réservée aux visiteurs disposant
+                        d'un code d'accès.
+                    </p>
+
+                    <form id="tvAccessForm">
+                        <input
+                            type="password"
+                            id="tvAccessCode"
+                            placeholder="Entrez votre code d'accès"
+                            autocomplete="off"
+                            required
+                        >
+
+                        <button type="submit" class="btn btn-primary">
+                            ACCÉDER À MASTER TV
+                        </button>
+
+                        <p id="tvError" class="tv-error" aria-live="polite"></p>
+                    </form>
+
+                    <span class="tv-access-note">
+                        MASTER MOHAMED · PRIVATE CHANNEL
+                    </span>
+                </div>
+
+            </div>
+
+            <!-- LECTEUR TV : CACHÉ AVANT LE BON CODE -->
+            <div class="tv-screen hidden" id="tvScreen">
+
+                <div class="tv-screen-header">
+                    <div>
+                        <span class="tv-live-dot"></span>
+                        <span class="eyebrow">MASTER TV · PLAYER</span>
+                    </div>
+
+                    <span class="status">Accès autorisé</span>
+                </div>
+
+                <div class="tv-player">
+                    <video
+                        id="masterVideo"
+                        controls
+                        playsinline
+                        preload="metadata"
+                        poster="images/master-tv-poster.jpg"
+                    >
+                        <source src="assets/videos/video_2026-12-23_12-24-29.mp4" type="video/mp4">
+                        Votre navigateur ne prend pas en charge la lecture vidéo.
+                    </video>
+                </div>
+
+                <div class="tv-video-info">
+                    <div>
+                        <p class="eyebrow">NOW PLAYING</p>
+                        <h3>MASTER TV — Votre programme</h3>
+                        <p>
+                            Bienvenue sur la chaîne privée MASTER MOHAMED.
+                        </p>
+                    </div>
+
+                    <button type="button" class="btn btn-outline btn-small"
+                        id="tvLogout">
+                        FERMER L'ACCÈS
+                    </button>
+                </div>
+
+            </div>
+
+
+            <h2 class="section-title">
+                Programmes <em>à découvrir</em>
+            </h2>
+
+            <div class="video-list">
+
+                <article class="video-item">
+                    <span class="status">À venir</span>
+                    <h3>Rencontre & discussion</h3>
+                    <p>
+                        Présentation du cadre, des valeurs et des règles
+                        de la plateforme.
+                    </p>
+                </article>
+
+                <article class="video-item">
+                    <span class="status">Replay</span>
+                    <h3>Questions fréquentes</h3>
+                    <p>
+                        Informations générales, consentement et préparation
+                        d’un échange.
+                    </p>
+                </article>
+
+                <article class="video-item">
+                    <span class="status">Annonce</span>
+                    <h3>Prochaine émission</h3>
+                    <p>
+                        La date et les informations seront publiées ici.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-main">
+
+            <a class="brand" href="index.html">
+                <span class="brand-mark">M<span>.</span></span>
+                <span class="brand-name">
+                    MASTER <b>MOHAMED</b>
+                    <small>PRIVATE EXPERIENCE</small>
+                </span>
+            </a>
+
+            <p>
+                Un univers privé présenté avec élégance,<br>
+                responsabilité et respect mutuel.
+            </p>
+
+            <div class="footer-links">
+                <a href="profile.html">Le Master</a>
+                <a href="tv.html">MASTER TV</a>
+                <a href="vip.html">VIP Club</a>
+                <a href="booking.html">Réservation</a>
+                <a href="legal.html">Mentions & règles</a>
+            </div>
+
+        </div>
+
+        <div class="container footer-bottom">
+            <span>
+                © <span class="year"></span> MASTER MOHAMED. Tous droits réservés.
+            </span>
+            <span>18+ · Consentement · Confidentialité</span>
+        </div>
+    </footer>
+
+    <!-- VÉRIFICATION DU CODE D'ACCÈS -->
+    <script>
+        const ACCESS_CODE = "MASTERMOHAMED@2026";
+
+        const accessForm = document.getElementById("tvAccessForm");
+        const accessScreen = document.getElementById("tvAccess");
+        const tvScreen = document.getElementById("tvScreen");
+        const codeInput = document.getElementById("tvAccessCode");
+        const errorMessage = document.getElementById("tvError");
+        const video = document.getElementById("masterVideo");
+        const logoutButton = document.getElementById("tvLogout");
+
+        accessForm.addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            if (codeInput.value.trim() === ACCESS_CODE) {
+                accessScreen.classList.add("hidden");
+                tvScreen.classList.remove("hidden");
+                errorMessage.textContent = "";
+                codeInput.value = "";
+            } else {
+                errorMessage.textContent = "Code incorrect. Veuillez réessayer.";
+                codeInput.value = "";
+                codeInput.focus();
+            }
+        });
+
+        logoutButton.addEventListener("click", function() {
+            video.pause();
+            video.currentTime = 0;
+
+            tvScreen.classList.add("hidden");
+            accessScreen.classList.remove("hidden");
+
+            codeInput.value = "";
+            errorMessage.textContent = "";
+        });
+    </script>
+
+</body>
+</html>

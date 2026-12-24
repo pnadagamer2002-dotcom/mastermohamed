@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#090909">
+    <meta name="description" content="VIP CLUB — MASTER MOHAMED">
+    <title>VIP CLUB — MASTER MOHAMED</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <span class="brand-mark">M<span>.</span></span>
+            <span class="brand-name">
+                MASTER <b>MOHAMED</b>
+                <small>PRIVATE EXPERIENCE</small>
+            </span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+
+        <nav class="main-nav" id="mainNav">
+            <a class="" href="index.html">Accueil</a>
+            <a class="" href="profile.html">Le Master</a>
+            <a class="" href="tv.html">MASTER TV</a>
+            <a class="active" href="vip.html">Club VIP</a>
+            <a class="" href="gallery.html">Galerie</a>
+            <a class="nav-cta" href="booking.html">Réserver</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero small">
+            <div class="container hero-content">
+                <p class="eyebrow">VIP · MASTER MOHAMED</p>
+                <h1>VIP<br>CLUB</h1>
+                <p class="hero-lead">
+                    Un espace privé accessible avec un code d’invitation.
+                </p>
+            </div>
+        </section>
+
+        <section class="section container">
+            <div class="two-col">
+                <div>
+                    <p class="eyebrow">PRIVATE ACCESS</p>
+                    <h2 class="section-title">THE <em>VIP CLUB</em></h2>
+                    <p class="muted">
+                        L’espace VIP présente les annonces, publications et
+                        contenus réservés aux visiteurs disposant d’une invitation.
+                    </p>
+                </div>
+
+                <div class="form-wrap">
+                    <form id="vipForm">
+                        <div class="field">
+                            <label for="vipCode">Code d’accès</label>
+                            <input id="vipCode" type="password"
+                                autocomplete="off"
+                                placeholder="Saisir votre code" required>
+                        </div>
+
+                        <button class="btn btn-primary"
+                            style="margin-top:18px;width:100%">
+                            Entrer dans le club ↗
+                        </button>
+
+                        <p id="vipMessage" class="muted" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+
+            <div id="vipContent" hidden class="section">
+                <p class="eyebrow">MEMBER AREA</p>
+                <h2 class="section-title">
+                    Bienvenue dans <em>le club.</em>
+                </h2>
+                <p class="muted">
+                    Sélection de vidéos réservées à l’espace de démonstration.
+                    Remplacez les fichiers exemples par vos propres vidéos autorisées.
+                </p>
+
+                <div class="video-list vip-video-list">
+                    <article class="video-item">
+                        <video controls preload="none" poster="" playsinline>
+                            <source src="assets/videos/IMG_3341.MP4"
+                                type="video/mp4">
+                            Votre navigateur ne prend pas en charge la vidéo.
+                        </video>
+                        <h3>Émission privée 01</h3>
+                        <p>Nouvelle publication VIP.</p>
+                    </article>
+
+                    <article class="video-item">
+                        <video controls preload="none" playsinline>
+                            <source src="assets/videos/IMG_9318.MP4"
+                                type="video/mp4">
+                            Votre navigateur ne prend pas en charge la vidéo.
+                        </video>
+                        <h3>Émission privée 02</h3>
+                        <p>Nouvelle publication VIP.</p>
+                    </article>
+
+                    <article class="video-item">
+                        <video controls preload="none" playsinline>
+                            <source src="assets/videos/IMG_4013.MP4"
+                                type="video/mp4">
+                            Votre navigateur ne prend pas en charge la vidéo.
+                        </video>
+                        <h3>Émission privée 03</h3>
+                        <p>Nouvelle publication VIP.</p>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-main">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">M<span>.</span></span>
+                <span class="brand-name">
+                    MASTER <b>MOHAMED</b>
+                    <small>PRIVATE EXPERIENCE</small>
+                </span>
+            </a>
+
+            <p>
+                Un univers privé présenté avec élégance,<br>
+                responsabilité et respect mutuel.
+            </p>
+
+            <div class="footer-links">
+                <a href="profile.html">Le Master</a>
+                <a href="tv.html">MASTER TV</a>
+                <a href="vip.html">VIP Club</a>
+                <a href="booking.html">Réservation</a>
+                <a href="legal.html">Mentions & règles</a>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <span>
+                © <span class="year"></span> MASTER MOHAMED. Tous droits réservés.
+            </span>
+            <span>18+ · Consentement · Confidentialité</span>
+        </div>
+    </footer>
+</body>
+</html>
